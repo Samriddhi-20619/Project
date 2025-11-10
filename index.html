@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        th{ 
+            width:1400px;
+            margin: auto;
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 15px;
+            color: white;
+            background-color: rgb(30, 109, 178);
+            font-family: sans-serif;
+        }
+        td{
+            width:1400px;
+            margin: auto;
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 15px;
+            font-family: sans-serif;
+        }
+        #report{
+            width:1400px;
+            margin: auto;
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 15px;
+        }
+        #report1{
+            width:850px;
+            margin: auto;
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-decoration: underline; text-align: center; color: rgb(45, 45, 183);">University Student Performance Dashboard</h1>
+    <h3 style="text-align: center; color:rgb(45, 45, 183);font-family: sans-serif;">Department Report - 2025</h3>
+    <table id="report">
+        <thead>
+            <tr>
+                <th>DEPARTMENT</th>
+                <th>STUDENT NAME</th>
+                <th>MARKS(OUT OF 100)</th>
+                <th>GRADE</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="3" style="font-weight: bold;">Computer Science</td>
+                    <td style="font-weight: bold; background-color: rgb(197, 237, 197);">Adarsh</td>
+                    <td style="font-weight: bold; background-color: rgb(197, 237, 197);">95</td>
+                    <td style="font-weight: bold; background-color: rgb(197, 237, 197);">A+</td>
+                <tr>
+                    <td style="background-color: rgb(221, 242, 248);">Riya</td>
+                    <td style="background-color: rgb(221, 242, 248);">89</td>
+                    <td style="background-color: rgb(221, 242, 248);">A</td></tr>
+                <tr>
+                    <td style="font-weight: bold; background-color: rgb(197, 237, 197);">Sam</td>
+                    <td style="font-weight: bold; background-color: rgb(197, 237, 197);">92</td>
+                    <td style="font-weight: bold; background-color: rgb(197, 237, 197);">A+</td></tr>
+            </tr>
+            <tr>
+                <td rowspan="2" style="font-weight: bold;background-color: rgb(221, 242, 248);">Mechanical</td>
+                    <td style="background-color: rgb(221, 242, 248);">Aarav</td>
+                    <td style="background-color: rgb(221, 242, 248);">85</td>
+                    <td style="background-color: rgb(221, 242, 248);">B+</td>
+                <tr>
+                    <td>Sneha</td>
+                    <td>88</td>
+                    <td>A</td></tr></tr>
+            </tr>
+            <tr>
+                <td colspan="4" style="background-color: rgb(221, 242, 248);">
+                    <h3 style="text-align: center; color:rgb(45, 45, 183); font-family: sans-serif;">Extra Activities</h3>
+                    <table id="report1">
+                        <tr>
+                            <th style="background-color: rgb(188, 233, 247);color:black">Event Name</th>
+                            <th style="background-color: rgb(188, 233, 247);color:black">Participation Year</th>
+                        </tr>
+                        <tr>
+                           <td style="background-color: rgb(221, 242, 248);">Coding Competition</td>
+                           <td style="background-color: rgb(221, 242, 248);">2024</td>
+                        </tr>
+                        <tr>
+                           <td style="background-color: white;">Hackathon</td>
+                           <td style="background-color: white;">2025</td>
+                        </tr>
+                        <tr>
+                           <td style="background-color: rgb(221, 242, 248);">Cultural Fest</td>
+                           <td style="background-color: rgb(221, 242, 248);">2023</tr>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="background-color:rgb(192, 238, 254);"></td>
+                <td style="background-color:rgb(192, 238, 254);font-weight: bold;">89.8</td>
+                <td style="background-color:rgb(192, 238, 254);font-weight:bold;">Average Marks</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
